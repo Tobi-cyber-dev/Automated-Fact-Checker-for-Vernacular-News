@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Fact Checker Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🧠 AI Fact Checker</h1>
+    <p class="subtitle">Verify information instantly across languages</p>
+
+    <div class="card">
+
+        <select id="language">
+            <option value="en">English</option>
+            <option value="te">Telugu</option>
+            <option value="hi">Hindi</option>
+            <option value="ta">Tamil</option>
+        </select>
+
+        <textarea id="inputText" placeholder="Enter your statement..."></textarea>
+
+        <button onclick="checkFact()">🚀 Check Fact</button>
+
+        <div id="result"></div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
